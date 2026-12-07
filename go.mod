@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/modelcontextprotocol/go-sdk v1.9.0
-	github.com/teamwork/twapi-go-sdk v1.39.0
+	github.com/teamwork/twapi-go-sdk v1.42.0
 )
 
 require (
